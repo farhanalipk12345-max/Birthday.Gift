@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday My Love 💖</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #0f0c1b, #2c163a, #1a0826);
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+        .container {
+            max-width: 400px;
+            margin: auto;
+            padding: 20px;
+        }
+        h1 {
+            color: #ffb6c1;
+            font-size: 26px;
+            margin-bottom: 10px;
+        }
+        p {
+            color: #dda0dd;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 182, 193, 0.2);
+            border-radius: 15px;
+            padding: 20px;
+            margin: 20px 0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+        .btn {
+            background: linear-gradient(45deg, #ff758c, #ff7eb3);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            border-radius: 25px;
+            cursor: pointer;
+            margin-top: 15px;
+            box-shadow: 0 4px 10px rgba(255, 117, 140, 0.4);
+        }
+        .hidden {
+            display: none;
+        }
+        .letter-box {
+            background: rgba(255, 255, 255, 0.1);
+            color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: left;
+            margin-top: 20px;
+            font-size: 14px;
+            line-height: 1.6;
+            border: 1px solid rgba(255, 182, 193, 0.3);
+        }
+        /* Glowing Heart Animation */
+        .animated-heart {
+            font-size: 70px;
+            margin: 20px 0;
+            animation: pulse 1.2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.25); }
+            100% { transform: scale(1); }
+        }
+        .timer {
+            font-size: 40px;
+            color: #ffb6c1;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        .mah {
+            color: #ff758c;
+        }
+        .name img {
+            max-width: 100%;
+            border-radius: 15px;
+            margin: 15px 0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        .name img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <!-- Step 1: Apke Pyaar Bhare Words -->
+        <div id="step1" class="card">
+            <h1>✨ Meri Jaan... ✨</h1>
+            <p>Tum meri zindagi ka sabse khubsurat tohfa ho. Tumhare bina meri har khushi adhoori hai. Aaj tumhara din hai, aur main chahta hoon ke ye duniya ka sabse pyara surprise ho tumhare liye...</p>
+            <button class="btn" onclick="nextStep(2)">Aage Dekho ➔</button>
+        </div>
+
+        <!-- Step 2: Animated Heart & I Love You Words -->
+        <div id="step2" class="card hidden">
+            <h1>I Love You So Much ❤️</h1>
+            <p>Tumse pyaar hai, har lamha, har din...</p>
+            
+            <!-- Guaranteed Working Animated Heart -->
+            <div class="animated-heart">💖</div>
+            
+            <button class="btn" onclick="nextStep(3)">Surprise Continue Karein ➔</button>
+        </div>
+
+        <!-- Step 3: 5 Second Magical Timer -->
+        <div id="step3" class="card hidden">
+            <h1>⏳ Magic shuru hone mein...</h1>
+            <div id="countdown" class="timer">5</div>
+            <p>Thoda sa intezaar, bas aage khubsurat surprise aane wala hai!</p>
+        </div>
+
+        <!-- Step 4: Love Letter & Dua Wala Part -->
+        <div id="step4" class="card hidden">
+            <h1>A Special Letter & Dua For You 🤲❤️</h1>
+            <p>Ek chota sa dil ka paigham aur aapke liye dua...</p>
+            <button class="btn" onclick="showLetter()">Letter Kholein</button>
+            
+            <div id="letterContent" class="letter-box hidden">
+                <p><b>Meri Dearest Life Partner,</b></p>
+                <p>Main shayad lafzon mein bayaan na kar saku ke main tumse kitna pyaar karta hoon. Tum meri khushi, mera sukoon aur meri poori duniya ho.</p>
+                <p><b>Meri Dua:</b> Allah se yahi dua hai ke wo tumhe har buri nazar se bachaye, tumhari zindgi mein sirf khushiyan aayein, aur humara sath hamesha salamat rahe.</p>
+                <p style="text-align: right;"><b>Hamesha Tumhara ❤️</b></p>
+            </div>
+            
+            <button class="btn" style="margin-top: 20px;" onclick="nextStep(5)">Final Surprise ➔</button>
+        </div>
+
+        <!-- Step 5: Final Page -->
+        <div id="step5" class="card hidden">
+            <div class="name">
+              <h2>Happy Birthday</h2>
+              <h1><span class="mah">❤</span> Ainee <span class="mah">❤</span></h1>
+              <p>My dear wife, you know how much I always wish to give you the best of what the world can offer. This day is no different. So I wish you a very happy birthday and I promise to love you forever!</p>
+              <img src="https://i.pinimg.com/originals/6c/48/1e/6c481e95cab0ac618d2cd1f54d385229.png" onclick="play()" alt="Birthday Gift">
+              <p></p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="audio" src="http://musicbeats.net/wp-content/uploads/2016/06/Happy-Birthday-Song-In-English.mp3"></audio>
+
+    <script>
+        function nextStep(stepNo) {
+            document.querySelectorAll('.card').forEach(card => card.classList.add('hidden'));
+            document.getElementById('step' + stepNo).classList.remove('hidden');
+
+            if (stepNo === 3) {
+                let timeLeft = 5;
+                let timerElem = document.getElementById('countdown');
+                timerElem.innerText = timeLeft;
+
+                let downloadTimer = setInterval(function(){
+                    timeLeft--;
+                    timerElem.innerText = timeLeft;
+                    if(timeLeft <= 0){
+                        clearInterval(downloadTimer);
+                        nextStep(4);
+                    }
+                }, 1000);
+            }
+        }
+
+        function showLetter() {
+            document.getElementById('letterContent').classList.remove('hidden');
+        }
+
+        function play(){
+            var audio = document.getElementById("audio");
+            audio.play();
+        }
+    </script>
+
+</body>
+</html>
